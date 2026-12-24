@@ -4,7 +4,7 @@
 
 Kestrel Freight & Logistics is a regional freight company with about 120 staff across two sites. The headquarters (HQ) houses executive, finance, operations and IT staff, the server room, and the public customer-tracking portal. The distribution center (DC) runs warehouse operations.
 
-The company needs a network that keeps working when something fails, protects sensitive systems, and gives customers access to the tracking portal.
+The company needs a network that keeps working when something fails, protects sensitive systems, and gives customers access to the tracking portal. HQ keeps working if any one core switch, access uplink, or gateway fails. The single edge router at HQ and the single router and switch at the DC are accepted risks.
 
 ## Sites and users
 
